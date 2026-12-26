@@ -1,3 +1,0 @@
----
-minor_changes:
-  - Initialize the ``zaephor.teleport`` collection skeleton with lint, test, integration, and CI gates.
